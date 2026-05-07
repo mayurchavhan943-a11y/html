@@ -1,0 +1,33 @@
+body{
+    font-family: Arial, sans-serif;
+    background: #f2f;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.login-box{
+    background: rgb(13,202,202);
+    padding: 60px;
+    border-radius: 90px;
+    width: 400px;
+    box-shadow: 0 0 10px rgba(2,7,0,0.1);
+    text-align: center;
+}
+input{
+    width: 100%;
+    padding: 8px;
+    margin: 9px;
+    box-sizing: border-box;
+}
+button{
+    width:100%;
+    padding: 8px;
+    background: rgb(194,61,21);
+    color: rgb(51,46,18);
+    border: none;
+    cursor: pointer;
+}
+button:hover{
+    background:#dc9d84;
+}
